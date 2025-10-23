@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Medical Voice Reporter - Ultrasound Edition",
+  "description": "An AI-powered web application for capturing voice dictation, managing notes, and generating professional ultrasound reports using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
